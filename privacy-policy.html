@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — Theo (BibleLock)</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.7; color: #333; background: #fafafa; }
+        .container { max-width: 720px; margin: 0 auto; padding: 40px 24px 80px; background: #fff; min-height: 100vh; }
+        h1 { font-size: 1.8em; margin-bottom: 8px; color: #1a1a1a; }
+        h2 { font-size: 1.3em; margin-top: 32px; margin-bottom: 12px; color: #1a1a1a; border-bottom: 1px solid #eee; padding-bottom: 6px; }
+        h3 { font-size: 1.1em; margin-top: 20px; margin-bottom: 8px; color: #333; }
+        p { margin-bottom: 12px; }
+        ul { margin-left: 24px; margin-bottom: 12px; }
+        li { margin-bottom: 6px; }
+        a { color: #d9a853; }
+        .meta { color: #888; font-size: 0.9em; margin-bottom: 24px; }
+        hr { border: none; border-top: 1px solid #eee; margin: 24px 0; }
+        strong { color: #1a1a1a; }
+        .nav { text-align: center; margin-bottom: 32px; font-size: 0.9em; }
+        .nav a { margin: 0 12px; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="nav">
+        <a href="index.html">Home</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-of-service.html">Terms of Service</a>
+    </div>
+
+    <h1>Privacy Policy</h1>
+    <p class="meta"><strong>Effective Date:</strong> March 4, 2026 &nbsp;|&nbsp; <strong>Last Updated:</strong> March 4, 2026</p>
+    <hr>
+
+    <h2>1. Introduction</h2>
+    <p>Welcome to Theo (also marketed as BibleLock and Theo Bible Study). This Privacy Policy explains how we collect, use, and protect your information when you use our iOS application ("the App," "Theo," or "we/us/our").</p>
+    <p>Theo is a faith-based productivity app that combines personalized Bible study with app-blocking functionality. The App is developed and operated by Thomas Maglietto, an individual based in North Carolina, United States.</p>
+    <p>This Privacy Policy applies to all users of the Theo iOS application, regardless of where you are located. By downloading, installing, or using Theo, you acknowledge that you have read and understood this Privacy Policy. If you do not agree with the practices described here, please do not use the App.</p>
+    <p>Theo does not require you to create an account, sign in, or provide an email address or phone number to use the App. There is no login system. Most of your personal information stays entirely on your device and is never transmitted to our servers.</p>
+
+    <h2>2. Information We Collect</h2>
+    <p>We collect information in three categories: information stored only on your device, information sent to our servers, and information collected automatically by third-party analytics tools.</p>
+
+    <h3>2.1 Information Stored On-Device Only</h3>
+    <p>The following information is collected during onboarding and through your use of the App. This data is stored locally on your device using iOS system storage (UserDefaults) and local databases. It is <strong>never transmitted to our servers</strong> except as specifically described in Section 2.2.</p>
+    <ul>
+        <li><strong>Personal details:</strong> First name, age range, gender, and denomination (provided during onboarding)</li>
+        <li><strong>Spiritual profile:</strong> Identity goal, commitment phrase, spiritual needs, and obstacles you identify</li>
+        <li><strong>Goals and schedule:</strong> Daily reading goals, lock schedule times, and reading schedule preferences</li>
+        <li><strong>Focus and fasting data:</strong> Focus timer session history, fasting session records, and selected apps for blocking (stored as anonymized FamilyControls tokens provided by Apple's Screen Time framework)</li>
+        <li><strong>Progress and gamification:</strong> Streaks, points, badges earned, faith level, reading plan progress, and activity feed history</li>
+        <li><strong>Bible engagement:</strong> Highlights, likes, and notes you make in the built-in Bible reader</li>
+        <li><strong>Chat history:</strong> Your full conversation history with Theo's AI assistant, stored locally via the App's chat persistence system</li>
+        <li><strong>App preferences:</strong> Language selection, notification settings, and other configuration choices</li>
+    </ul>
+    <p>You can delete all on-device data at any time by deleting the App from your device or by using the data deletion option in the App's Settings.</p>
+
+    <h3>2.2 Information Sent to Our Servers</h3>
+    <p>A limited amount of information is transmitted from your device to our servers in the following situations:</p>
+    <p><strong>AI Chat Messages</strong></p>
+    <p>When you send a message to Theo's AI assistant, the following data is transmitted to our server (an AWS Lambda function) which proxies the request to the OpenAI API for generating a response:</p>
+    <ul>
+        <li>Your message text</li>
+        <li>Your first name (if you provided one during onboarding)</li>
+        <li>Your denomination (if you provided one during onboarding)</li>
+        <li>The conversation turn count (how many messages have been exchanged in the current conversation)</li>
+    </ul>
+    <p>This data is transmitted in real-time and is <strong>not stored on our servers</strong>. Our server acts as a pass-through proxy: it receives your message, forwards it to OpenAI to generate a response, streams the response back to your device, and discards the data. Under OpenAI's API terms of service, inputs submitted through the API are <strong>not used to train OpenAI's models</strong>.</p>
+    <p><strong>Feedback Submissions</strong></p>
+    <p>If you choose to submit feedback through the App, the following data is sent to our database (hosted on Supabase):</p>
+    <ul>
+        <li>Feedback category and message text you write</li>
+        <li>App version and build number</li>
+        <li>Device model and iOS version</li>
+        <li>An anonymous analytics identifier (PostHog distinct ID, which is not linked to your name or email)</li>
+    </ul>
+    <p>Feedback submissions are rate-limited to 10 per day per device. Feedback data is stored on Supabase servers for the purpose of improving the App.</p>
+
+    <h3>2.3 Information Collected Automatically</h3>
+    <p>The following information is collected automatically by third-party services integrated into the App:</p>
+    <p><strong>Product Analytics (PostHog)</strong></p>
+    <p>We use PostHog for product analytics to understand how people use the App and to improve the experience. PostHog collects:</p>
+    <ul>
+        <li>Custom events (57+ event types), including app opens, screen views, button taps, and feature usage patterns</li>
+        <li>Person properties set once at onboarding: age range, gender, denomination, daily goal, notification preference, Screen Time permission status, spiritual needs, and obstacles</li>
+        <li>Session replay is <strong>not currently enabled</strong>. If we enable it in the future, all text input fields will be masked so that anything you type is not visible in recordings.</li>
+    </ul>
+    <p>PostHog identifies your device using an auto-generated anonymous distinct ID. We do <strong>not</strong> collect your Apple Advertising Identifier (IDFA), and the App does <strong>not</strong> display an App Tracking Transparency prompt because we do not track you across other companies' apps or websites.</p>
+    <p><strong>Crash Reporting (Firebase Crashlytics)</strong></p>
+    <p>We use Firebase Crashlytics to monitor app stability. When the App crashes, Crashlytics automatically collects:</p>
+    <ul>
+        <li>Crash reports and stack traces (technical details about what went wrong)</li>
+        <li>Device model, operating system version, and app version</li>
+        <li>Anonymous installation identifier</li>
+    </ul>
+    <p>This data is used exclusively to identify and fix bugs.</p>
+    <p><strong>Push Notification Tokens</strong></p>
+    <p>If you grant notification permission, Apple provides the App with an APNs (Apple Push Notification service) device token. This token is used solely to deliver the notifications you opted into (such as reading reminders and fasting check-ins). We do not use push tokens for marketing or advertising.</p>
+
+    <h2>3. How We Use Your Information</h2>
+    <p>We use the information described above for the following purposes:</p>
+    <ul>
+        <li><strong>Personalization:</strong> Your name, denomination, spiritual needs, and preferences are used to personalize the App experience, including Theo's AI responses, devotional content, and encouragement messages.</li>
+        <li><strong>AI-powered responses:</strong> When you chat with Theo, your message and limited context (name, denomination, turn count) are sent to the OpenAI API to generate relevant, faith-informed responses.</li>
+        <li><strong>App-blocking functionality:</strong> The apps you select for blocking are stored as anonymized FamilyControls tokens on your device and are used by iOS system frameworks to enforce focus sessions and fasting periods.</li>
+        <li><strong>Progress tracking:</strong> Streaks, points, badges, reading plan progress, and fasting data are stored on your device to provide you with a sense of accomplishment and continuity.</li>
+        <li><strong>Analytics and improvement:</strong> Aggregated, anonymous usage data helps us understand which features are valuable, where users encounter friction, and how to prioritize development work.</li>
+        <li><strong>Crash fixing:</strong> Crash reports help us identify and resolve technical issues that affect app stability.</li>
+        <li><strong>Notifications:</strong> If you opt in, we send reminders for reading sessions, fasting encouragement, and other time-sensitive prompts you configure.</li>
+        <li><strong>Feedback response:</strong> If you submit feedback, we may use it to fix bugs, improve features, or understand user needs. We do not respond to feedback directly (there is no reply mechanism) unless you provide a contact method in your message.</li>
+    </ul>
+    <p>We do <strong>not</strong> use your information for advertising, profiling for ad targeting, or selling to third parties.</p>
+
+    <h2>4. Third-Party Services</h2>
+    <p>Theo integrates with the following third-party services. Each service receives only the data described below and is subject to its own privacy policy.</p>
+
+    <h3>4.1 OpenAI</h3>
+    <ul>
+        <li><strong>Purpose:</strong> Powers Theo's AI chat assistant responses</li>
+        <li><strong>Data received:</strong> Chat message text, first name (if set), denomination (if set), conversation turn count</li>
+        <li><strong>Data retention by OpenAI:</strong> Per OpenAI's API data usage policy, API inputs and outputs are retained for up to 30 days for abuse and misuse monitoring, then deleted. API inputs are <strong>not</strong> used to train OpenAI's models.</li>
+        <li><strong>Privacy policy:</strong> <a href="https://openai.com/privacy">https://openai.com/privacy</a></li>
+    </ul>
+
+    <h3>4.2 PostHog</h3>
+    <ul>
+        <li><strong>Purpose:</strong> Product analytics</li>
+        <li><strong>Data received:</strong> Anonymous usage events, person properties (age range, gender, denomination, daily goal, notification preference, Screen Time status, spiritual needs, obstacles)</li>
+        <li><strong>Hosting location:</strong> United States</li>
+        <li><strong>Privacy policy:</strong> <a href="https://posthog.com/privacy">https://posthog.com/privacy</a></li>
+    </ul>
+
+    <h3>4.3 Firebase Crashlytics (Google)</h3>
+    <ul>
+        <li><strong>Purpose:</strong> Crash reporting and app stability monitoring</li>
+        <li><strong>Data received:</strong> Crash reports, stack traces, device model, OS version, app version, anonymous installation ID</li>
+        <li><strong>Privacy policy:</strong> <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li>
+    </ul>
+
+    <h3>4.4 Apple</h3>
+    <ul>
+        <li><strong>Purpose:</strong> In-app purchase processing (subscriptions), push notification delivery, and Screen Time / FamilyControls framework for app blocking</li>
+        <li><strong>Data received:</strong> Apple manages all payment processing for in-app subscriptions. We do not receive or store your payment information, credit card number, or Apple ID. Apple also handles push notification delivery via APNs tokens.</li>
+        <li><strong>Privacy policy:</strong> <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></li>
+    </ul>
+
+    <h3>4.5 Supabase</h3>
+    <ul>
+        <li><strong>Purpose:</strong> Storage of user-submitted feedback only</li>
+        <li><strong>Data received:</strong> Feedback category, message text, app version, build number, device model, OS version, anonymous PostHog distinct ID</li>
+        <li><strong>Privacy policy:</strong> <a href="https://supabase.com/privacy">https://supabase.com/privacy</a></li>
+    </ul>
+
+    <h2>5. Data Sharing</h2>
+    <p><strong>We do not sell, rent, or trade your personal information to third parties.</strong></p>
+    <p>We share data only with the third-party services listed in Section 4, and only to the extent described in that section. Specifically:</p>
+    <ul>
+        <li>Chat message content is transmitted to OpenAI through our server proxy for the sole purpose of generating AI responses. It is not stored on our servers.</li>
+        <li>Anonymous usage analytics are sent to PostHog for product improvement.</li>
+        <li>Crash data is sent to Firebase Crashlytics for stability monitoring.</li>
+        <li>Feedback submissions are stored on Supabase for product improvement.</li>
+        <li>Apple processes all payments and handles push notification delivery.</li>
+    </ul>
+    <p>We may disclose information if required to do so by law, regulation, legal process, or governmental request. We may also disclose information if we believe in good faith that disclosure is necessary to protect our rights, your safety, or the safety of others.</p>
+
+    <h2>6. Data Retention</h2>
+    <p><strong>On-device data:</strong> All data stored locally on your device (personal details, chat history, progress, preferences, Bible notes, fasting data) remains on your device until you delete the App or use the in-app data deletion feature in Settings. We have no access to this data and cannot delete it remotely.</p>
+    <p><strong>Feedback data:</strong> Feedback submissions stored on Supabase are retained indefinitely for product improvement purposes. If you request deletion of your feedback data, we will process your request within 30 days. Contact us at the email address in Section 12 to make a deletion request.</p>
+    <p><strong>Analytics data:</strong> Usage analytics collected by PostHog are retained according to PostHog's data retention policies. You may contact us to request deletion of analytics data associated with your anonymous identifier.</p>
+    <p><strong>Crash reports:</strong> Crash data collected by Firebase Crashlytics is retained according to Google's Firebase data retention policies, typically for 90 days.</p>
+    <p><strong>AI chat data:</strong> Chat messages sent to OpenAI through our proxy are not stored on our servers. OpenAI retains API inputs for up to 30 days for abuse monitoring per their API data usage policy, after which they are deleted.</p>
+
+    <h2>7. Data Security</h2>
+    <p>We take reasonable measures to protect the information associated with your use of Theo:</p>
+    <ul>
+        <li><strong>On-device storage:</strong> The majority of your personal data never leaves your device. It is stored using iOS system storage mechanisms (UserDefaults and local databases) and is protected by your device's built-in security features, including device passcode, Face ID, or Touch ID.</li>
+        <li><strong>Encryption in transit:</strong> All data transmitted between the App and our servers or third-party services is encrypted using HTTPS (TLS).</li>
+        <li><strong>No passwords or credentials:</strong> Because Theo has no account system, there are no passwords, email addresses, or login credentials to protect or that could be compromised.</li>
+        <li><strong>Minimal server-side data:</strong> Our server proxy does not store chat messages. Feedback is the only user-generated data stored on our servers.</li>
+        <li><strong>Access controls:</strong> Server infrastructure is configured with appropriate access controls and is managed by a single developer (the App owner).</li>
+    </ul>
+    <p>While we implement reasonable security measures, no method of electronic transmission or storage is 100% secure. We cannot guarantee absolute security of your information.</p>
+
+    <h2>8. Your Rights</h2>
+
+    <h3>8.1 All Users</h3>
+    <p>Regardless of where you are located, you have the following rights:</p>
+    <ul>
+        <li><strong>Delete on-device data:</strong> You can delete all data stored on your device by deleting the Theo app or by using the data deletion option in the App's Settings.</li>
+        <li><strong>Request deletion of server-side data:</strong> You can request deletion of any feedback submissions or analytics data associated with your device by contacting us at saveonemoreperson@gmail.com. We will process deletion requests within 30 days.</li>
+        <li><strong>Opt out of analytics:</strong> You may contact us to request that we cease collecting analytics data from your device.</li>
+        <li><strong>Manage notifications:</strong> You can disable push notifications at any time through the iOS Settings app or within Theo's settings.</li>
+    </ul>
+
+    <h3>8.2 European Economic Area (EEA) and United Kingdom Residents &mdash; GDPR</h3>
+    <p>If you are located in the European Economic Area (EEA) or the United Kingdom, you have additional rights under the General Data Protection Regulation (GDPR) and equivalent UK legislation:</p>
+    <ul>
+        <li><strong>Right of access:</strong> You have the right to request a copy of the personal data we hold about you.</li>
+        <li><strong>Right to rectification:</strong> You have the right to request correction of any inaccurate personal data we hold about you.</li>
+        <li><strong>Right to erasure ("right to be forgotten"):</strong> You have the right to request that we delete your personal data. For on-device data, you can accomplish this by deleting the App. For server-side data, contact us and we will process your request within 30 days.</li>
+        <li><strong>Right to data portability:</strong> You have the right to request your personal data in a structured, commonly used, and machine-readable format.</li>
+        <li><strong>Right to restrict processing:</strong> You have the right to request that we restrict the processing of your personal data under certain circumstances.</li>
+        <li><strong>Right to withdraw consent:</strong> Where we process your data based on consent, you have the right to withdraw that consent at any time.</li>
+        <li><strong>Right to lodge a complaint:</strong> You have the right to lodge a complaint with your local data protection authority (DPA) if you believe your data protection rights have been violated.</li>
+    </ul>
+    <p><strong>Legal bases for processing (GDPR):</strong></p>
+    <ul>
+        <li><strong>Consent:</strong> For analytics data collection.</li>
+        <li><strong>Legitimate interest:</strong> For crash reporting and product improvement.</li>
+        <li><strong>Contract performance:</strong> For delivering the App's core features, including AI chat functionality.</li>
+    </ul>
+    <p>To exercise any of these rights, contact us at saveonemoreperson@gmail.com. We will respond to your request within 30 days.</p>
+
+    <h3>8.3 California Residents &mdash; CCPA</h3>
+    <p>If you are a California resident, you have the following rights under the California Consumer Privacy Act (CCPA) and the California Privacy Rights Act (CPRA):</p>
+    <ul>
+        <li><strong>Right to know:</strong> You have the right to request that we disclose the categories and specific pieces of personal information we have collected about you.</li>
+        <li><strong>Right to delete:</strong> You have the right to request deletion of your personal information.</li>
+        <li><strong>Right to opt out of sale or sharing:</strong> We do <strong>not</strong> sell your personal information. We do <strong>not</strong> share your personal information for cross-context behavioral advertising.</li>
+        <li><strong>Right to non-discrimination:</strong> We will not discriminate against you for exercising any of your CCPA rights.</li>
+    </ul>
+    <p>To exercise your rights, contact us at saveonemoreperson@gmail.com. We will respond to verifiable consumer requests within 45 days.</p>
+
+    <h2>9. Children's Privacy</h2>
+    <p>Theo is intended for users aged 13 and older. During onboarding, we present an age selection screen. The age option for users under 13 is not displayed, and the App is designed to prevent knowing collection of personal information from children under the age of 13.</p>
+    <p>We do not knowingly collect, use, or disclose personal information from children under 13 in compliance with the Children's Online Privacy Protection Act (COPPA) and similar international regulations.</p>
+    <p>If you are a parent or guardian and believe your child under 13 has provided personal information through Theo, please contact us immediately at saveonemoreperson@gmail.com. We will take prompt steps to delete such information.</p>
+
+    <h2>10. International Users</h2>
+    <p>Theo is developed and operated in the United States. If you are accessing the App from outside the United States, please be aware that data transmitted to our servers is processed in the United States.</p>
+    <p>By using Theo, you acknowledge and consent to the transfer of your information to the United States and other countries that may have different data protection laws than your country of residence.</p>
+    <p>For users in the EEA and UK, transfers of personal data outside the EEA/UK are conducted in reliance on appropriate safeguards, including the service providers' data processing agreements and, where applicable, Standard Contractual Clauses approved by the European Commission.</p>
+
+    <h2>11. Changes to This Privacy Policy</h2>
+    <p>We may update this Privacy Policy from time to time to reflect changes in our practices, the App's features, or applicable laws. When we make changes, we will update the "Effective Date" and "Last Updated" dates at the top of this document. Your continued use of Theo after the effective date of any changes constitutes your acceptance of the updated Privacy Policy.</p>
+
+    <h2>12. Contact Us</h2>
+    <p>If you have questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us:</p>
+    <p><strong>Thomas Maglietto</strong><br>
+    Email: <a href="mailto:saveonemoreperson@gmail.com">saveonemoreperson@gmail.com</a><br>
+    Location: North Carolina, United States</p>
+    <p>We will make reasonable efforts to respond to all inquiries within 30 days.</p>
+</div>
+</body>
+</html>
